@@ -1,0 +1,11 @@
+{
+  "output_repo_commit_message": "2025-09-11_12-52-03_main_f1ca77f; ",
+  "output_repo_branch": "2025-09-17_13-51-40_main_4e1df39",
+  "output_repo_commit_hash": "cb0c69d62a32fbb99603bafdbc62c9852cd6219b",
+  "project_repo_commit_hash": "4e1df39cfab46cfc5ab164177c4f97fdb672eb3f",
+  "project_repo_folder_name": "RDM-model-repo",
+  "project_repo_remotes": [],
+  "python_sys_args": "['C:\\\\Users\\\\katha\\\\miniforge3\\\\envs\\\\rdm-editable-optional\\\\Scripts\\\\rdm', 'data', 'import', 'C:\\\\Users\\\\katha\\\\Dokumente_cadet\\\\CADET-RDM-Debug\\\\RDM-test-repo\\\\output', '2025-09-11_12-52-03_main_f1ca77f']",
+  "tags": "",
+  "options_hash": null
+}
